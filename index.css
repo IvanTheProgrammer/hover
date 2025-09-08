@@ -1,69 +1,200 @@
-.main{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    height: 100vh;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  min-height: 200vh;
+ 
+}
+ 
+.navigation-header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  position: absolute;
+  z-index: 100;
+  width: 100%;
+}
+ 
+.logo{
+  height: 100px;
+  width: 100px;
+  border-radius: 50px;
+}
+ 
+.navigaton-button{
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: space-between;
+  margin-right: 10px;
+  right: 50px;
+  width: 400px;
+  font-weight: bold;
+  list-style: none;
+}
+ 
+.home{
+  text-decoration: none;
+  color: red;
+}
+ 
+.Menu{
+  text-decoration: none;
+  color: red;
+}
+ 
+.Whats{
+  text-decoration: none;
+  color: red;
+}
+ 
+.Contact{
+  text-decoration: none;
+  color: red;
+}
+ 
+ 
+.hero {
+  position: relative;
+  height: 100vh;
+  background: #fff;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+}
+ 
+.circle {
+  width: 700px;
+  height: 700px;
+  border-radius: 350px;
+  background: #ff0000;
+  position:absolute;
+  bottom:-200px;
+  right: -200px;
+  z-index: 1;
+}
+ 
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 500px;
+}
+ 
+.content h1 {
+  font-size: 3rem;
+  color: #222;
+}
+ 
+.content p {
+  margin: 20px 0;
+  font-size: 1.2rem;
+  color: #555;
+}
+ 
+button {
+  background: #ff0000;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 25px;
+}
+ 
+.coke-can {
+  position: absolute;
+  right: 1%;
+  bottom: 10%;
+  height: 650px;
+  z-index: 2;
+}
+ 
+.header-2{
+  margin-top: 15px;
+  text-align: center;
+}
+ 
+.Cola-Evolution{
+  font-family: Verdana;
+  color: red;
+}
+ 
+.CocaColas-container{
+  display: flex;
+  column-gap: 15px;
+  justify-content: center;
+  margin-top: 50px;
+ 
+}
+ 
+.vitage-container{
+  width: 400px;
+  box-shadow: rgba(233, 36, 36, 0.2) 0px 7px 29px 0px;
+  padding-bottom: 10px;
+  transition: transform 0.3s ease;
+}
+ 
+.vitage-container:hover{
+  transform: scale(1.1);  
+  cursor: pointer;      
+}
+ 
+.vintage-img{
+  width: 100%;
+  object-fit:cover;
+  height: 400px;
+}
+ 
+.classic-img, .modern-img{
+  width: 100%;
+  height: 400px;
+}
+ 
+.bottle-year{
+  background-color: rgb(246, 208, 208);
+  padding-left: 15px;
+  padding-bottom:5px;
+  padding-top: 5px;
+  margin-top: 10px;
+  margin-left: 20px;
+  width: 90%;
+  border-radius: 20px;
+  color: red;
+  font-weight: bolder;
+}
+ 
+.Bottle-info{
+  width: 99%;
+  padding:15px;
+}
+ 
+.bottle-name{
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+ 
+.vintage-info{
+  margin-top: 10px;
+}
+ 
+.View-btn, .View1-btn, .View2-btn{
+  font-weight: bolder;
+  margin-left: 10px;
+  width: 95%;
+  border-radius: 10px;
+}
+ 
+.View1-btn, .View2-btn{
+  margin-top: 18px;
+}
+ 
+.View-btn:hover,.View1-btn:hover, .View2-btn:hover{
+  background-color: rgb(131, 9, 9);
 }
 
-.main-box{
-    width: 400px;
-    border: none;
-    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
-    padding: 10px;
-    border-radius: 10px;
-    height: 400px;
-}
-
-.main-box:hover{
-    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
-}
-
-p{
-    font-family: Arial;
-    font-weight: bolder;
-    margin-left: 10px;
-}
-
-p:hover{
-    color: blue;
-}
-
-.login-txt{
-    font-size: 25px;
-}
-
-input{
-    height: 25px;
-    border-radius: 5px;
-    border: solid gray 1px;
-    width: 90%;
-    margin-bottom: 12px;
-    padding: 10px;
-    margin-left: 10px;
-    margin-top: 20px;
-}
-
-
-input:focus{
-    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
-    border: 3px solid blue
-    
-}
-.login-btn{
-    color:blue;
-    font-weight: bolder;
-    width: 95%;
-    height: 40px;
-    background-color: white;
-    margin-left: 10px;
-    border-color: blue;
-    margin-top: 20px;
-    
-}
-
-.login-btn:hover{
-    border: 5px;
-    box-shadow: #0416b633 0px 2px 8px 0px;
-    color: white;
-    background-color: blue;
-}
